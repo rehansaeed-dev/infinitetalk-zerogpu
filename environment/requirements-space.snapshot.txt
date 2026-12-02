@@ -1,0 +1,16 @@
+# Historical known-working Space snapshot. Not a universal lockfile.
+# Recorded for the deployment described in environment/README.md.
+#
+# The spaces package is omitted on purpose. ZeroGPU installs and manages it.
+# Do not add a direct wheel URL here. Install Torch, torchvision, and torchaudio
+# for Python 3.12 from the public PyTorch index whose CUDA tag matches the
+# Space image. FlashAttention and xFormers must use that same Python, Torch,
+# CUDA, and CPU architecture; a mismatched wheel will fail to import.
+gradio==6.30.0
+torch==2.12.1
+torchvision==0.27.1
+torchaudio==2.11.0
+transformers==5.20.2
+optimum-quanto==0.2.7
+kernels==0.17.2
+xfuser==0.4.1
